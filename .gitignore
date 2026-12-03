@@ -1,0 +1,18 @@
+# 실험 산출물 (Git 에 올리지 않음)
+datasets/
+runs/
+reports/
+demo/
+*.cache
+models/*_ncnn_model/
+simple/
+practice/
+
+# 파이썬 캐시 / 가상환경
+__pycache__/
+.venv/
+
+# macOS
+.DS_Store
+
+# 데이터 이미지·라벨(yolo/data), yolo11n.pt, best.onnx 는 용량이 작아서 함께 올림

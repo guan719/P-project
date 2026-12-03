@@ -1,0 +1,32 @@
+{
+  "trained_at": "2026-12-03T12:22:09",
+  "duration_min": 3.4,
+  "run_dir": "/Users/parkgwandae/Downloads/Raspbot-v2-self-driving-car-main/05_yolo11_pipeline/runs/train/raspbot_dice",
+  "base_model": "yolo11n.pt",
+  "device": "cpu",
+  "classes": [
+    "dice"
+  ],
+  "params": {
+    "epochs": 50,
+    "imgsz": 320,
+    "batch": 16
+  },
+  "results": {
+    "best": {
+      "epoch": 40,
+      "precision": 0.90692,
+      "recall": 1.0,
+      "mAP50": 0.97171,
+      "mAP50-95": 0.58523
+    },
+    "last": {
+      "epoch": 50,
+      "precision": 0.86315,
+      "recall": 1.0,
+      "mAP50": 0.94706,
+      "mAP50-95": 0.54462
+    },
+    "epochs_run": 50
+  }
+}
